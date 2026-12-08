@@ -1,0 +1,12 @@
+{
+  "name": "camtu-luanhoi",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cẩm Tú Luân Hồi · Ngọc Điện Hoa Chương (Redesigned Responsive Edition)",
+  "scripts": {
+    "start": "node server.mjs",
+    "unpack": "node scripts/unpack.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

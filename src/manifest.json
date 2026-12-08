@@ -1,0 +1,647 @@
+{
+  "manifest": [
+    {
+      "index": 0,
+      "region": "\\0rolldown/runtime.js",
+      "file": "000_0rolldown_runtime.js",
+      "prefix": ""
+    },
+    {
+      "index": 1,
+      "region": "game/pact-gifts.mjs",
+      "file": "001_game_pact-gifts.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 2,
+      "region": "game/fantasy-pet-catalog.mjs",
+      "file": "002_game_fantasy-pet-catalog.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 3,
+      "region": "game/fantasy-pet-engine.mjs",
+      "file": "003_game_fantasy-pet-engine.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 4,
+      "region": "game/age-risks.mjs",
+      "file": "004_game_age-risks.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 5,
+      "region": "game/supplies.mjs",
+      "file": "005_game_supplies.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 6,
+      "region": "game/honorific-data.mjs",
+      "file": "006_game_honorific-data.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 7,
+      "region": "game/encounters.mjs",
+      "file": "007_game_encounters.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 8,
+      "region": "game/white-moon-events.mjs",
+      "file": "008_game_white-moon-events.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 9,
+      "region": "game/female-speech.mjs",
+      "file": "009_game_female-speech.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 10,
+      "region": "game/female-relationships.mjs",
+      "file": "010_game_female-relationships.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 11,
+      "region": "game/miao-wardrobe111.mjs",
+      "file": "011_game_miao-wardrobe111.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 12,
+      "region": "game/inventory.mjs",
+      "file": "012_game_inventory.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 13,
+      "region": "game/vip-faces1793.mjs",
+      "file": "013_game_vip-faces1793.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 14,
+      "region": "game/feature-assets16.mjs",
+      "file": "014_game_feature-assets16.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 15,
+      "region": "game/coronation.mjs",
+      "file": "015_game_coronation.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 16,
+      "region": "game/court-population.mjs",
+      "file": "016_game_court-population.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 17,
+      "region": "game/male-portraits-v78.mjs",
+      "file": "017_game_male-portraits-v78.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 18,
+      "region": "game/court.mjs",
+      "file": "018_game_court.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 19,
+      "region": "game/fashion-awards.mjs",
+      "file": "019_game_fashion-awards.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 20,
+      "region": "game/fashion-festival.mjs",
+      "file": "020_game_fashion-festival.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 21,
+      "region": "game/disfigurement.mjs",
+      "file": "021_game_disfigurement.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 22,
+      "region": "game/fishing.mjs",
+      "file": "022_game_fishing.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 23,
+      "region": "game/imperial-lake.mjs",
+      "file": "023_game_imperial-lake.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 24,
+      "region": "game/imperial-night.mjs",
+      "file": "024_game_imperial-night.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 25,
+      "region": "game/favored-court.mjs",
+      "file": "025_game_favored-court.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 26,
+      "region": "game/rank-schema.mjs",
+      "file": "026_game_rank-schema.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 27,
+      "region": "game/family-origins.mjs",
+      "file": "027_game_family-origins.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 28,
+      "region": "game/court-titles.mjs",
+      "file": "028_game_court-titles.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 29,
+      "region": "game/envy.mjs",
+      "file": "029_game_envy.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 30,
+      "region": "game/painting.mjs",
+      "file": "030_game_painting.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 31,
+      "region": "game/life-engine.mjs",
+      "file": "031_game_life-engine.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 32,
+      "region": "game/fantasy-souvenir-catalog.mjs",
+      "file": "032_game_fantasy-souvenir-catalog.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 33,
+      "region": "game/child-titles.mjs",
+      "file": "033_game_child-titles.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 34,
+      "region": "game/fantasy-consorts.mjs",
+      "file": "034_game_fantasy-consorts.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 35,
+      "region": "game/npc-mortality.mjs",
+      "file": "035_game_npc-mortality.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 36,
+      "region": "game/dowager-engine.mjs",
+      "file": "036_game_dowager-engine.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 37,
+      "region": "game/family.mjs",
+      "file": "037_game_family.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 38,
+      "region": "game/consort-catalog.mjs",
+      "file": "038_game_consort-catalog.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 39,
+      "region": "game/dark-pact.mjs",
+      "file": "039_game_dark-pact.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 40,
+      "region": "game/imperial-night-view.mjs",
+      "file": "040_game_imperial-night-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 41,
+      "region": "game/pact-hand-contours.mjs",
+      "file": "041_game_pact-hand-contours.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 42,
+      "region": "game/vip-neck-contours.mjs",
+      "file": "042_game_vip-neck-contours.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 43,
+      "region": "game/pact-assets-v60.mjs",
+      "file": "043_game_pact-assets-v60.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 44,
+      "region": "game/vip-feature-review16.mjs",
+      "file": "044_game_vip-feature-review16.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 45,
+      "region": "game/miao-art111.mjs",
+      "file": "045_game_miao-art111.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 46,
+      "region": "game/face-art-v62.mjs",
+      "file": "046_game_face-art-v62.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 47,
+      "region": "game/dark-pact-view.mjs",
+      "file": "047_game_dark-pact-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 48,
+      "region": "game/mortality-view.mjs",
+      "file": "048_game_mortality-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 49,
+      "region": "game/court-copy.mjs",
+      "file": "049_game_court-copy.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 50,
+      "region": "game/fantasy-portrait.mjs",
+      "file": "050_game_fantasy-portrait.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 51,
+      "region": "game/souvenir-view.mjs",
+      "file": "051_game_souvenir-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 52,
+      "region": "game/consort-view.mjs",
+      "file": "052_game_consort-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 53,
+      "region": "game/inner-court.mjs",
+      "file": "053_game_inner-court.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 54,
+      "region": "game/dowager-view.mjs",
+      "file": "054_game_dowager-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 55,
+      "region": "game/favored-view.mjs",
+      "file": "055_game_favored-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 56,
+      "region": "game/inner-court-view.mjs",
+      "file": "056_game_inner-court-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 57,
+      "region": "game/imperial-secret-view.mjs",
+      "file": "057_game_imperial-secret-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 58,
+      "region": "game/wishing-pool-view.mjs",
+      "file": "058_game_wishing-pool-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 59,
+      "region": "game/bag-pagination.mjs",
+      "file": "059_game_bag-pagination.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 60,
+      "region": "game/touch-controls.mjs",
+      "file": "060_game_touch-controls.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 61,
+      "region": "game/chest-art.mjs",
+      "file": "061_game_chest-art.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 62,
+      "region": "game/fashion-award-view.mjs",
+      "file": "062_game_fashion-award-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 63,
+      "region": "game/guqin.mjs",
+      "file": "063_game_guqin.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 64,
+      "region": "game/female-notice-view.mjs",
+      "file": "064_game_female-notice-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 65,
+      "region": "game/sisterhood-view.mjs",
+      "file": "065_game_sisterhood-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 66,
+      "region": "game/tea-catching.mjs",
+      "file": "066_game_tea-catching.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 67,
+      "region": "game/tea-art.mjs",
+      "file": "067_game_tea-art.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 68,
+      "region": "game/palace-seasons.mjs",
+      "file": "068_game_palace-seasons.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 69,
+      "region": "game/shop-prices.mjs",
+      "file": "069_game_shop-prices.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 70,
+      "region": "game/shop-trade.mjs",
+      "file": "070_game_shop-trade.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 71,
+      "region": "game/shop-view.mjs",
+      "file": "071_game_shop-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 72,
+      "region": "game/journey-cg.mjs",
+      "file": "072_game_journey-cg.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 73,
+      "region": "game/entry-story.mjs",
+      "file": "073_game_entry-story.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 74,
+      "region": "game/entry-story-view.mjs",
+      "file": "074_game_entry-story-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 75,
+      "region": "game/dowry-view.mjs",
+      "file": "075_game_dowry-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 76,
+      "region": "game/adoption-view.mjs",
+      "file": "076_game_adoption-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 77,
+      "region": "game/posthumous-view.mjs",
+      "file": "077_game_posthumous-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 78,
+      "region": "game/fashion-festival-view.mjs",
+      "file": "078_game_fashion-festival-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 79,
+      "region": "game/appearance-view.mjs",
+      "file": "079_game_appearance-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 80,
+      "region": "game/account-form.mjs",
+      "file": "080_game_account-form.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 81,
+      "region": "game/release-info.mjs",
+      "file": "081_game_release-info.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 82,
+      "region": "game/modal-layout.mjs",
+      "file": "082_game_modal-layout.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 83,
+      "region": "game/lake-view.mjs",
+      "file": "083_game_lake-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 84,
+      "region": "game/endings.mjs",
+      "file": "084_game_endings.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 85,
+      "region": "game/save-summary.mjs",
+      "file": "085_game_save-summary.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 86,
+      "region": "game/ranking-period.mjs",
+      "file": "086_game_ranking-period.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 87,
+      "region": "game/ranking-client.mjs",
+      "file": "087_game_ranking-client.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 88,
+      "region": "game/account-point-credit.mjs",
+      "file": "088_game_account-point-credit.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 89,
+      "region": "game/account-rank-recovery.mjs",
+      "file": "089_game_account-rank-recovery.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 90,
+      "region": "game/progress-safety.mjs",
+      "file": "090_game_progress-safety.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 91,
+      "region": "game/online-client.mjs",
+      "file": "091_game_online-client.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 92,
+      "region": "game/online-ui.mjs",
+      "file": "092_game_online-ui.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 93,
+      "region": "game/coronation-ui.mjs",
+      "file": "093_game_coronation-ui.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 94,
+      "region": "game/palace-music.mjs",
+      "file": "094_game_palace-music.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 95,
+      "region": "game/dom-update.mjs",
+      "file": "095_game_dom-update.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 96,
+      "region": "game/portrait-loading.mjs",
+      "file": "096_game_portrait-loading.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 97,
+      "region": "game/tea-crafting.mjs",
+      "file": "097_game_tea-crafting.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 98,
+      "region": "game/palace-incidents.mjs",
+      "file": "098_game_palace-incidents.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 99,
+      "region": "game/monthly-side-events.mjs",
+      "file": "099_game_monthly-side-events.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 100,
+      "region": "game/lake-ambush.mjs",
+      "file": "100_game_lake-ambush.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 101,
+      "region": "game/face-elixir.mjs",
+      "file": "101_game_face-elixir.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 102,
+      "region": "game/new-year.mjs",
+      "file": "102_game_new-year.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 103,
+      "region": "game/envy-event.mjs",
+      "file": "103_game_envy-event.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 104,
+      "region": "game/palace-engine.mjs",
+      "file": "104_game_palace-engine.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 105,
+      "region": "game/guqin-view.mjs",
+      "file": "105_game_guqin-view.mjs",
+      "prefix": "\n"
+    },
+    {
+      "index": 106,
+      "region": "game/new-year-view.mjs",
+      "file": "106_game_new-year-view.mjs",
+      "prefix": "\n"
+    }
+  ],
+  "tail": "\n"
+}

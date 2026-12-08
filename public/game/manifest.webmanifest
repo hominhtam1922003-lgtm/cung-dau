@@ -1,0 +1,15 @@
+{
+  "name": "Cẩm Tú Luân Hồi · Ngọc Điện Hoa Chương",
+  "short_name": "Cẩm Tú",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111b2a",
+  "theme_color": "#1b365d",
+  "icons": [
+    {
+      "src": "/game/assets/overhaul/emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

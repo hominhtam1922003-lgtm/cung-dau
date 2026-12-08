@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="50%" stop-color="#edf2f7"/>
+      <stop offset="100%" stop-color="#e2ebf3"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#9ec5d8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#6fa3be" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4e829e" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c5385"/>
+      <stop offset="100%" stop-color="#193354"/>
+    </linearGradient>
+    <linearGradient id="roofGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9a25e"/>
+      <stop offset="100%" stop-color="#926c34"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e3a5f" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Silk parchment base -->
+  <rect width="960" height="720" fill="url(#silk)"/>
+  <rect width="960" height="720" fill="url(#grid)"/>
+
+  <!-- Outer imperial walls -->
+  <rect x="28" y="24" width="904" height="672" rx="14" fill="none" stroke="#234268" stroke-width="4" stroke-opacity="0.55"/>
+  <rect x="40" y="36" width="880" height="648" rx="10" fill="none" stroke="#b08d57" stroke-width="1.5" stroke-dasharray="6 4" stroke-opacity="0.7"/>
+
+  <!-- Misty hills top backdrop -->
+  <path d="M40 160 Q180 70 330 135 T650 110 T920 155 L920 40 L40 40 Z" fill="#c7d8e8" fill-opacity="0.38"/>
+  <path d="M40 190 Q240 120 470 155 T920 140 L920 40 L40 40 Z" fill="#9fb9d2" fill-opacity="0.22"/>
+
+  <!-- Central Imperial Axis Walkway -->
+  <rect x="454" y="90" width="52" height="565" fill="#dfe8f1" stroke="#2c5385" stroke-opacity="0.22"/>
+  <line x1="480" y1="90" x2="480" y2="655" stroke="#b08d57" stroke-width="1.5" stroke-dasharray="4 6" stroke-opacity="0.65"/>
+
+  <!-- Horizontal Imperial Boulevards -->
+  <rect x="95" y="242" width="770" height="24" fill="#dfe8f1" stroke="#2c5385" stroke-opacity="0.18"/>
+  <rect x="95" y="458" width="770" height="22" fill="#dfe8f1" stroke="#2c5385" stroke-opacity="0.18"/>
+
+  <!-- Crescent Lotus Lake (Left-Lower Garden & Thủy Tạ) -->
+  <path d="M135 375 C115 445 145 535 235 555 C325 575 395 520 390 455 C385 395 315 350 230 355 C178 358 148 352 135 375 Z" fill="url(#lake)" stroke="#2c5385" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M165 425 Q240 410 330 432" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.45"/>
+  <path d="M195 495 Q275 512 345 486" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.4"/>
+  <!-- Jade arched bridge -->
+  <path d="M235 455 Q278 430 322 455" fill="none" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"/>
+  <path d="M235 455 Q278 430 322 455" fill="none" stroke="#2c5385" stroke-width="1.5"/>
+
+  <!-- Imperial Garden Greenery Groves -->
+  <g fill="#7fa89b" fill-opacity="0.38" stroke="#366258" stroke-opacity="0.35">
+    <circle cx="170" cy="315" r="28"/>
+    <circle cx="215" cy="300" r="22"/>
+    <circle cx="255" cy="322" r="26"/>
+    <circle cx="710" cy="315" r="30"/>
+    <circle cx="760" cy="335" r="24"/>
+    <circle cx="785" cy="295" r="22"/>
+    <circle cx="660" cy="540" r="24"/>
+    <circle cx="705" cy="555" r="28"/>
+  </g>
+
+  <!-- Central Main Throne Hall (Điện Thừa Thiên - Top Center) -->
+  <g transform="translate(365,92)">
+    <rect x="18" y="48" width="194" height="72" rx="4" fill="#f7f9fc" stroke="#234268" stroke-width="2"/>
+    <polygon points="0,54 115,6 230,54 205,54 115,20 25,54" fill="url(#roofGold)" stroke="#5c4119" stroke-width="1.5"/>
+    <polygon points="22,36 115,0 208,36 184,36 115,12 46,36" fill="url(#roof)" stroke="#13253e" stroke-width="1.5"/>
+    <rect x="92" y="72" width="46" height="48" fill="#c84b31" fill-opacity="0.82" stroke="#702315"/>
+    <line x1="50" y1="56" x2="50" y2="118" stroke="#234268" stroke-opacity="0.4"/>
+    <line x1="180" y1="56" x2="180" y2="118" stroke="#234268" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Four Side Palaces (Left & Right Courtyards) -->
+  <g stroke="#1b365d" stroke-width="1.5">
+    <!-- Upper Left Palace -->
+    <g transform="translate(115,148)">
+      <rect x="14" y="32" width="142" height="58" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,36 85,4 170,36" fill="url(#roof)"/>
+      <rect x="68" y="54" width="34" height="36" fill="#2c5385" fill-opacity="0.22"/>
+    </g>
+    <!-- Upper Right Palace -->
+    <g transform="translate(675,148)">
+      <rect x="14" y="32" width="142" height="58" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,36 85,4 170,36" fill="url(#roof)"/>
+      <rect x="68" y="54" width="34" height="36" fill="#2c5385" fill-opacity="0.22"/>
+    </g>
+    <!-- Mid Left Courtyard -->
+    <g transform="translate(265,260)">
+      <rect x="10" y="28" width="124" height="50" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,32 72,4 144,32" fill="url(#roof)"/>
+    </g>
+    <!-- Mid Right Courtyard -->
+    <g transform="translate(552,260)">
+      <rect x="10" y="28" width="124" height="50" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,32 72,4 144,32" fill="url(#roof)"/>
+    </g>
+    <!-- Lower Right Pavilions (Library, Medical, Wardrobe, Kitchen) -->
+    <g transform="translate(540,410)">
+      <rect x="12" y="26" width="116" height="46" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,30 70,4 140,30" fill="url(#roof)"/>
+    </g>
+    <g transform="translate(725,420)">
+      <rect x="10" y="24" width="106" height="44" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,28 63,4 126,28" fill="url(#roof)"/>
+    </g>
+    <g transform="translate(625,525)">
+      <rect x="12" y="24" width="112" height="44" rx="3" fill="#f7f9fc"/>
+      <polygon points="0,28 68,4 136,28" fill="url(#roof)"/>
+    </g>
+    <!-- Lakeside Pavilion -->
+    <g transform="translate(185,442)">
+      <rect x="14" y="22" width="64" height="32" rx="2" fill="#f7f9fc"/>
+      <polygon points="0,25 46,2 92,25" fill="url(#roofGold)"/>
+    </g>
+  </g>
+
+  <!-- South Vermilion Gate (Cửa Chu Tước) -->
+  <g transform="translate(385,590)">
+    <rect x="18" y="34" width="154" height="52" rx="3" fill="#c84b31" fill-opacity="0.88" stroke="#6c2114" stroke-width="1.8"/>
+    <polygon points="0,38 95,4 190,38" fill="url(#roof)" stroke="#13253e" stroke-width="1.5"/>
+    <path d="M74 86 L74 58 Q95 44 116 58 L116 86 Z" fill="#193354"/>
+  </g>
+
+  <!-- Corner Porcelain Cloud Ornaments -->
+  <g fill="none" stroke="#234268" stroke-width="2" stroke-opacity="0.45">
+    <path d="M52 72 Q52 52 72 52 L110 52"/>
+    <path d="M908 72 Q908 52 888 52 L850 52"/>
+    <path d="M52 648 Q52 668 72 668 L110 668"/>
+    <path d="M908 648 Q908 668 888 668 L850 668"/>
+  </g>
+
+  <!-- Subtle compass rose bottom-left -->
+  <g transform="translate(96,620)" stroke="#234268" stroke-opacity="0.45" fill="none">
+    <circle r="24" stroke-width="1.2"/>
+    <circle r="18" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <polygon points="0,-20 5,0 0,6 -5,0" fill="#c84b31" fill-opacity="0.7" stroke="none"/>
+    <polygon points="0,20 5,0 0,-6 -5,0" fill="#234268" fill-opacity="0.5" stroke="none"/>
+  </g>
+</svg>

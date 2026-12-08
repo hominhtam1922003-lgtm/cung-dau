@@ -1,0 +1,10 @@
+# Runtime data & local saves
+data/
+*.tmp
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+*.log
